@@ -18,13 +18,13 @@ It is designed to make campaign scheduling more consistent, scalable, and less m
 
 ```mermaid
 flowchart LR
-    A[Article uploaded] --> B[Low-code orchestration (Make.com)]
-    B --> C[AI-generated titles, keywords, promo variants]
-    C --> D[Payload aggregation + validation]
-    D --> E[Azure EasyAuth]
-    E --> F[Azure Function Scheduler]
-    F --> G[Microsoft Graph batch event creation]
-    G --> H[Outlook shared calendar populated]
+    A["Article uploaded"] --> B["Low-code orchestration via Make"]
+    B --> C["AI-generated titles, keywords, promo variants"]
+    C --> D["Payload aggregation and validation"]
+    D --> E["Azure EasyAuth"]
+    E --> F["Azure Function Scheduler"]
+    F --> G["Microsoft Graph batch event creation"]
+    G --> H["Outlook shared calendar populated"]
 ```
 
 ---
